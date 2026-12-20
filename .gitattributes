@@ -1,0 +1,2 @@
+# Electron が配布する Chromium ライセンス文書の元のバイト列を保持する。
+licenses/chromium.html -text -diff
