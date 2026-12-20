@@ -22,4 +22,4 @@
 
 ## 5. 更新と問い合わせ
 
-利用条件や配布内容の変更は公式配布元に掲載します。不具合や利用に関する連絡は [Issues](https://github.com/r6820/UniDekK-app/issues) をご利用ください。
+利用条件や配布内容の変更は公式配布元に掲載します。不具合や利用に関する連絡は [Issues](https://github.com/r6820/UniDekK-app/issues) または [r6820.u@gmail.com](mailto:r6820.u@gmail.com) をご利用ください。
