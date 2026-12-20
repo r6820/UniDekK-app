@@ -1,6 +1,6 @@
-# unidekk
+# UniDekK
 
-<img src="assets/icon.png" alt="unidekk" width="96" />
+<img src="assets/icon.png" alt="UniDekK" width="96" />
 
 カード検索・デッキ構築を行うデスクトップアプリケーションです。
 
@@ -19,7 +19,7 @@
 
 ## ダウンロード
 
-配布対象は Windows（64 ビット）です。公開開始後は [Releases](https://github.com/r6820/unidekk-app/releases) からインストーラをダウンロードしてください。
+配布対象は Windows（64 ビット）です。公開開始後は [Releases](https://github.com/r6820/UniDekK-app/releases) からインストーラをダウンロードしてください。
 
 初回版はコード署名を行っていません。Windows Defender SmartScreen などによる警告が表示される場合があります。配布元とリリースページの SHA-256 を確認し、ご利用環境のセキュリティ設定や組織の管理方針に従ってください。環境によっては未署名アプリを実行できません。詳細は [Microsoft の SmartScreen に関する説明](https://learn.microsoft.com/en-us/windows/apps/package-and-deploy/smartscreen-reputation) を参照してください。
 
@@ -27,7 +27,7 @@
 
 初回起動では取得元が未登録です。カード検索を使う場合は、**ファイル → 取得元設定の管理…** からカタログ URL を登録するか、ローカルの設定ファイル一式を取り込んでください。
 
-[設定配布リポジトリ](https://github.com/r6820/unidekk-configs) では、架空のカードデータを使ったサンプル設定と配布形式を公開しています。
+[設定配布リポジトリ](https://github.com/r6820/UniDekK-configs) では、架空のカードデータを使ったサンプル設定と配布形式を公開しています。
 
 初回リリースでは実在のカードゲームの設定を提供しません。使用する取得元の利用条件を確認のうえご利用ください。
 
@@ -48,7 +48,7 @@ Windows では通常 `%APPDATA%\unidekk` にデッキ、設定、カード情報
 
 ## 不具合の報告
 
-公開開始後は [Issues](https://github.com/r6820/unidekk-app/issues) で報告できます。発生条件、アプリのバージョン、再現手順を記載してください。必要に応じて **ファイル → 診断ログを保存…** から診断情報を書き出してください。
+公開開始後は [Issues](https://github.com/r6820/UniDekK-app/issues) で報告できます。発生条件、アプリのバージョン、再現手順を記載してください。必要に応じて **ファイル → 診断ログを保存…** から診断情報を書き出してください。
 
 ## 利用条件
 

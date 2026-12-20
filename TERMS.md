@@ -1,10 +1,10 @@
-# unidekk 利用条件
+# UniDekK 利用条件
 
-本利用条件は、unidekk の初回公開版から適用されます。
+本利用条件は、UniDekK の初回公開版から適用されます。
 
 ## 1. 利用
 
-利用者は本アプリを無償でダウンロード、インストールし、利用できます。公式の配布元は [r6820/unidekk-app の Releases](https://github.com/r6820/unidekk-app/releases) です。更新もこの配布元を利用します。
+利用者は本アプリを無償でダウンロード、インストールし、利用できます。公式の配布元は [r6820/UniDekK-app の Releases](https://github.com/r6820/UniDekK-app/releases) です。更新もこの配布元を利用します。
 
 ## 2. 権利
 
@@ -22,4 +22,4 @@
 
 ## 5. 更新と問い合わせ
 
-利用条件や配布内容の変更は公式配布元に掲載します。不具合や利用に関する連絡は [Issues](https://github.com/r6820/unidekk-app/issues) をご利用ください。
+利用条件や配布内容の変更は公式配布元に掲載します。不具合や利用に関する連絡は [Issues](https://github.com/r6820/UniDekK-app/issues) をご利用ください。
