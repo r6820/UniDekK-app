@@ -1,6 +1,6 @@
 # Third-party licenses
 
-初回正式リリース候補 v0.1.0 の配布物に含まれるライブラリとライセンス情報です。最終リリース時の配布物に合わせて確認・更新します。
+v0.1.0 の配布物に含まれるライブラリとライセンス情報です。
 
 ## ライセンス本文
 
@@ -12,6 +12,8 @@
 - [Chromium](licenses/chromium.html)
 - [boolbase 1.0.0 の補足](licenses/boolbase-1.0.0.txt)
 - [lazy-val 1.0.5 の補足](licenses/lazy-val-1.0.5.txt)
+- [Tailwind CSS 4.1.17](licenses/tailwindcss-4.1.17.txt)
+- [undici 7.30.1 に含まれる別のコード（Fetch、formdata-polyfill、fetch-blob、ws）](licenses/undici-7.30.1.txt)
 
 ## パッケージとして同梱される依存の一覧
 
