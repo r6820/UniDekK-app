@@ -2,8 +2,6 @@
 
 <img src="assets/icon.png" alt="UniDekK" width="96" />
 
-[![downloads](https://img.shields.io/github/downloads/r6820/UniDekK-app/total)](https://github.com/r6820/UniDekK-app/releases)
-
 カード検索・デッキ構築を行うデスクトップアプリケーションです。
 
 カード情報の取得方法をプラグイン（JSON ファイル）で定義し、さまざまな取得元に対応できる仕組みを備えています。
